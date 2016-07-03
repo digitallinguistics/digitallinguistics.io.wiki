@@ -1,12 +1,12 @@
 # Languages
 - Chitimacha
 - Kisii
-- Iñupiaq
+- Iñupiaq
 - Luhya
 - Turkish
-- Swahili
-- Zapotec (Juchitán/Isthmus) - Chris Brendel
-- Mixtec (Tlahuapeño) - UCSB Field Methods Class
+- Swahili (notes, UCLA data, Kamusi)
+- Zapotec (Juchitán/Isthmus) - Chris Brendel
+- Mixtec (Tlahuapeño) - UCSB Field Methods Class
 - Chatino (Zenzontepec) - Eric Campbell
 - Abawiri - Brendon Yoder
 - Enggano - Brendon Yoder
@@ -20,7 +20,7 @@
 - Waorani - Alexia Fawcett
 - ??? - Yi-Yang Cheng
 - Wendat - Megan Lukaniec
-- ??? (Vanuatu) - Caroline Crouch, Kevin Schäfer
+- ??? (Vanuatu) - Caroline Crouch, Kevin Schäfer
 - Abkhaz - Caroline Crouch
 - Koryak - Dibella Caminsky
 - Chini - Joseph Brooks
@@ -47,6 +47,6 @@
 - Choctaw - Aaron Broadwell
 - Hiligaynon - UCSB Field Methods Class (Marianne Mithun, Megan Lukaniec, Pat Hall)
 - Shona - UCSB Field Methods Class (Joseph Brooks, Brad McDonnell, Carol Genetti)
-- Chumash (Obispeño) - w/Marianne Mithun
+- Chumash (Obispeño) - w/Marianne Mithun
 - Latin
 - Old English
