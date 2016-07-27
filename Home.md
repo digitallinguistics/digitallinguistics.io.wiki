@@ -50,3 +50,4 @@
 - Chumash (Obispeño) - w/Marianne Mithun
 - Latin
 - Old English
+- Corpora from Linguistic Data Consortium
