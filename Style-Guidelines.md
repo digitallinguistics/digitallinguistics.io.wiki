@@ -1,1 +1,1 @@
-Style guidelines
+DLx coding styles largely follow those laid out in the AirBnB style guides for [JavaScript](https://github.com/airbnb/javascript) and [Ruby](https://github.com/airbnb/ruby). Linters with a few DLx-specific rules can be found in the [Assets repo](https://github.com/digitallinguistics/assets/tree/master/stylesheets).
