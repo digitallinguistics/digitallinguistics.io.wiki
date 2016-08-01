@@ -1,5 +1,5 @@
 Repo            | Domain                    | Description
-:-------------- | ------------------------: | -----------
+--------------: | ------------------------: | -----------
 `assets`        |        [`cdn.dlx.org`][1] | Assets shared across DLx projects.
 `dlx-api`       |        [`api.dlx.org`][2] | The DLx database API.
 `dlx-api-js`    |     [GitHub][3], [npm][4] | A JavaScript SDK for interacting with the DLx database.
