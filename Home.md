@@ -5,7 +5,7 @@ Repo            | Domain                    | Description
 `dlx‑api‑js`    |     [GitHub][3], [npm][4] | A JavaScript SDK for interacting with the DLx API.
 `dlx‑api‑node`  |     [GitHub][5], [npm][6] | A Node.js SDK for interacting with the DLx API.
 `dlx‑api‑py`    |     [GitHub][7], [npm][8] | A Python SDK for interacting with the DLx API.
-`dlx-api-rb`    |   [Github][20], [npm][21] | A Ruby SDK for interacting with the DLX API.
+`dlx-api-rb`    |   [GitHub][20], [npm][21] | A Ruby SDK for interacting with the DLX API.
 `dlx‑app`       |        [`app.dlx.org`][9] | The source code for the client-side web app for managing linguistic data.
 `dlx‑blog`      |      [`blog.dlx.org`][10] | The source code for the DLx blog, hosted with Ghost.
 `dlx‑js`        |   [GitHub][11], [npm][12] | A JavaScript library for working with linguistic data in DLx format.
