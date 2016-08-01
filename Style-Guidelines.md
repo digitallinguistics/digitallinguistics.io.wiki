@@ -6,7 +6,7 @@ Deviations from the AirBnB guide are as follows:
 * [Function spacing](https://github.com/airbnb/javascript#functions--signature-spacing) is as follows: `const y = function doStuff () {};`.
 * [Only use shortcuts or syntax tricks if the code remains readable.](https://github.com/airbnb/javascript#comparison--shortcuts) This helps make your code more [self-documenting](https://www.sitepoint.com/self-documenting-javascript/#dontusesyntaxtricks).
 
-Individual rules can be overridden on a line-by-line basis at the discretion of the programmer by using inline configuration comments. This forces the programmer to explicitly document that they have considered the rule, and decided not to abide by it in that instance.
+Individual rules can be overridden on a line-by-line basis at the discretion of the programmer by using inline configuration comments. This forces the programmer to explicitly document that they have considered the rule, and decided not to abide by it in that instance. If it seems like the stylesheet needs to be changed, [open an issue for discussion](https://github.com/digitallinguistics/dlx-org/issues).
 
 Other DLx style considerations include:
 * Order things alphabetically whenever sensible, or group items into logical collections and then order alphabetically.
