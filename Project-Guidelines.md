@@ -1,6 +1,6 @@
 * Use the latest version of [Node Current](https://nodejs.org/en/download/current/), not LTS.
 * Use the latest stable JavaScript syntax, and use compilers (like [Babel](https://babeljs.io/)) to make the code backwards compatible.
-* Use [Jasmine](http://jasmine.github.io/) for unit testing.
+* Use [Jasmine](http://jasmine.github.io/) for unit testing. Whenever you fix a bug, write a regression test. Write separate unit tests and integration tests (a test that calls an API is an integration test).
 * Code should be tested against Firefox, Chrome, Edge, and Safari for desktop and mobile ([Browser Sandbox](https://turbo.net/browsers) is a good cross-browser testing tool). **NB:** Consider [BrowserStack](https://www.browserstack.com/) in the future.
 * Follow the [DLx Style Guidelines](https://github.com/digitallinguistics/dlx-org/wiki/Style-Guidelines) when writing code.
 * Avoid using libraries or packages whenever possible. This is because:
