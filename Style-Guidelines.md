@@ -12,3 +12,4 @@ Individual rules can be overridden on a line-by-line basis at the discretion of 
 
 Other DLx style considerations include:
 * Order things alphabetically whenever sensible, or group items into logical collections and then order alphabetically.
+* Do not use `ALL_CAPS` for constants. Use regular `camelCase`.
