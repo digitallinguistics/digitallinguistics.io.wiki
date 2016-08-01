@@ -1,0 +1,2 @@
+* Use the latest version of [Node Current](https://nodejs.org/en/download/current/), not LTS.
+* Use the [DLx ESLint stylesheet](https://github.com/digitallinguistics/assets/blob/master/stylesheets/.eslintrc) to lint code.
