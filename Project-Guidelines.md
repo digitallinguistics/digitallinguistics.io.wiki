@@ -1,2 +1,2 @@
 * Use the latest version of [Node Current](https://nodejs.org/en/download/current/), not LTS.
-* Use the [DLx ESLint stylesheet](https://github.com/digitallinguistics/assets/blob/master/stylesheets/.eslintrc) to lint code. It will need to be customized slightly for each repository (namely, which environments are enabled in the "env" attribute).
+* Follow the [DLx Style Guidelines](https://github.com/digitallinguistics/dlx-org/wiki/Style-Guidelines) when writing code.
