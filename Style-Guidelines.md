@@ -3,7 +3,6 @@ DLx coding styles largely follow those laid out in the AirBnB style guides for [
 Deviations from the AirBnB guide are as follows:
 * [Using iterators is fine.](https://github.com/airbnb/javascript#iterators--nope) They can be useful for asynchronous flow control.
 * [Using generators is fine.](https://github.com/airbnb/javascript#generators--nope)
-* [Function spacing](https://github.com/airbnb/javascript#functions--signature-spacing) is as follows: `const y = function doStuff () {};`.
 * [Only use shortcuts or syntax tricks if the code remains readable.](https://github.com/airbnb/javascript#comparison--shortcuts) This helps make your code more [self-documenting](https://www.sitepoint.com/self-documenting-javascript/#dontusesyntaxtricks).
 * [Blocks may have padding](https://github.com/airbnb/javascript#whitespace--padded-blocks) if they are more than one line, but if they consist of just one line, no padding is necessary.
 * [ES6 getters/setters are okay](https://github.com/airbnb/javascript#accessors--no-getters-setters), but should be used sparingly, and perform simple functions without side effects. Do not use them for validation (consider using Proxy instead).
