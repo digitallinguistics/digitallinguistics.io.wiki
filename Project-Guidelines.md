@@ -1,5 +1,6 @@
 * Use the latest version of [Node Current](https://nodejs.org/en/download/current/), not LTS.
 * Use the latest stable JavaScript syntax, and use compilers (like [Babel](https://babeljs.io/)) to make the code backwards compatible.
+* Code should be tested against Firefox, Chrome, Edge, and Safari for desktop and mobile ([Browser Sandbox](https://turbo.net/browsers) is a good cross-browser testing tool). **NB:** Consider [BrowserStack](https://www.browserstack.com/) in the future.
 * Follow the [DLx Style Guidelines](https://github.com/digitallinguistics/dlx-org/wiki/Style-Guidelines) when writing code.
 * Avoid using libraries or packages whenever possible. This is because:
   - DLx aims to have a user-friendly code base that is easy for developers to understand, extend, and contribute to. Using vanilla JavaScript whenever possible means that developers do not have to learn new libraries to understand our code.
