@@ -13,8 +13,8 @@ Repo            | Domain                    | Description
 `dlx‑org`       | [`www.dlx.org`][14] [`developer.dlx.org`][15] | Source code for the DLx website, consisting of mostly informational content. Also contains content for the `developer.dlx.org` subdomain, with information for developers. Much of the documentation for DLx projects is redirected to the relevant GitHub pages at [https://digitallinguistics.github.io/{project}](). The main website also serves as a router to other subdomains as well (e.g. `dlx.org/blog` --> `blog.dlx.org`).
 `dlx‑py`        |   [GitHub][16], [npm][17] | A Python library for working with linguistic data in DLx format.
 `dlx-rb`        |   [GitHub][22], [npm][23] | A Ruby library for working with linguistic data in DLx format.
-`dlx‑spec`      |   [`schemas.dlx.org`][18] | The specification for the DLx data format, in JSON Schema.
-`dlx‑writer`    |    [`writer.dlx.org`][19] | Platform for writing linguistic publications in HTML, using live DLx data.
+`dlx‑spec`      |   [`schemas.dlx.org`][18] | The specification for the DLx data format, using JSON Schema.
+`dlx‑writer`    |    [`writer.dlx.org`][19] | A platform for writing linguistic publications in HTML, using live DLx data.
 
 [1]:  https://github.com/digitallinguistics/assets
 [2]:  https://digitallinguistics.github.io/dlx-api
