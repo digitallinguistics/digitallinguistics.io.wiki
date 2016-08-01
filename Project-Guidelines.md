@@ -1,2 +1,9 @@
 * Use the latest version of [Node Current](https://nodejs.org/en/download/current/), not LTS.
 * Follow the [DLx Style Guidelines](https://github.com/digitallinguistics/dlx-org/wiki/Style-Guidelines) when writing code.
+* Avoid using libraries or packages whenever possible. This is because:
+  - DLx aims to have a user-friendly code base that is easy for developers to understand, extend, and contribute to. Using vanilla JavaScript whenever possible means that developers do not have to learn new libraries to understand our code.
+  - Often only a few functions are needed from the library, and this is not worth the resource cost of adding in the entire dependency.
+  - It makes maintenance and managing dependencies much simpler.
+* If you do need to use a package/library, consider finding just the relevant part of the code base, taking the time to understand it, and copying or reusing that, rather than adding the entire library as a dependency.
+* Using a package/library is okay if the task requires a high level of technical or specialty knowledge, or involves potential security risks (e.g. a library for generating and parsing JSON Web Tokens).
+* Frameworks (e.g. Backbone, Express) must be approved by the other developers working on that component of the project before being used, because they involve a learning curve.
