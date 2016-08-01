@@ -10,9 +10,10 @@ Repo            | Domain                    | Description
 `dlx‑blog`      |      [`blog.dlx.org`][10] | Source code for the DLx blog, hosted with Ghost.
 `dlx‑js`        |   [GitHub][11], [npm][12] | A JavaScript library for working with linguistic data in DLx format.
 `dlx‑login`     |     [`login.dlx.org`][13] | Source code for DLx's single sign-on page. Also handles OAuth requests and issues API tokens (JWTs).
-`dlx‑org`       |       [`www.dlx.org`][14] [`developer.dlx.org`][15] | Source code for the DLx website, consisting of mostly informational content. Also contains content for the `developer.dlx.org` subdomain, with information for developers. Much of the documentation for DLx projects is redirected to the relevant GitHub pages at [https://digitallinguistics.github.io/{project}](). The main website also serves as a router to other subdomains as well (e.g. `dlx.org/blog` --> `blog.dlx.
+`dlx‑org`       | [`www.dlx.org`][14] [`developer.dlx.org`][15] | Source code for the DLx website, consisting of mostly informational content. Also contains content for the `developer.dlx.org` subdomain, with information for developers. Much of the documentation for DLx projects is redirected to the relevant GitHub pages at [https://digitallinguistics.github.io/{project}](). The main website also serves as a router to other subdomains as well (e.g. `dlx.org/blog` --> `blog.dlx.org`).
 `dlx‑py`        |   [GitHub][16], [npm][17] | A Python library for working with linguistic data in DLx format.
-`dlx‑spec`      |   [`schemas.dlx.org`][18] | The specifications for the DLx data format.
+`dlx-rb`        |   [GitHub][22], [npm][23] | A Ruby library for working with linguistic data in DLx format.
+`dlx‑spec`      |   [`schemas.dlx.org`][18] | The specification for the DLx data format, in JSON Schema.
 `dlx‑writer`    |    [`writer.dlx.org`][19] | Platform for writing linguistic publications in HTML, using live DLx data.
 
 [1]:  https://github.com/digitallinguistics/assets
@@ -36,3 +37,5 @@ Repo            | Domain                    | Description
 [19]: https://writer.digitallinguistics.org
 [20]: https://digitallinguistics.github.io/dlx-api-rb
 [21]: https://www.npmjs.com/package/dlx-api-rb
+[22]: https://digitallinguistics.github.io/dlx-rb
+[23]: https://www.npmjs.com/package/dlx-rb
