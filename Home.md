@@ -1,4 +1,4 @@
-Repo            | Domain                    | Description
+Repo            | Domain (`dlx` = `digitallinguistics')                    | Description
 --------------- | ------------------------: | -----------
 `assets`        |        [`cdn.dlx.org`][1] | Branding assets and other images for use across DLx projects. Mostly SVGs.
 `dlx‑api`       |        [`api.dlx.org`][2] | The source code for the DLx API.
