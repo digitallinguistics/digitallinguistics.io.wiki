@@ -1,8 +1,12 @@
-DLx coding styles largely follow those laid out in the AirBnB style guides for [JavaScript](https://github.com/airbnb/javascript) and [Ruby](https://github.com/airbnb/ruby).
-
-To install the AirBnB linter for JavaScript, follow the directions [here](https://www.npmjs.com/package/eslint-config-airbnb).
-
-DLx-specific extensions and changes to the AirBnB style guide can be downloaded [here](https://github.com/digitallinguistics/assets/tree/master/stylesheets).
+DLx coding styles largely follow those laid out in the AirBnB style guides for [JavaScript](https://github.com/airbnb/javascript) and [Ruby](https://github.com/airbnb/ruby). Linters for the DLx style guides are available [here](https://github.com/digitallinguistics/assets/tree/master/stylesheets):
 
 Deviations from the AirBnB guide are as follows:
+* [Using iterators is fine.](https://github.com/airbnb/javascript#iterators--nope) They can be useful for asynchronous flow control.
 * [Using generators is fine.](https://github.com/airbnb/javascript#generators--nope)
+* [Function spacing](https://github.com/airbnb/javascript#functions--signature-spacing) is as follows: `const y = function doStuff () {};`.
+* [Only use shortcuts or syntax tricks if the code remains readable.](https://github.com/airbnb/javascript#comparison--shortcuts) This helps make your code more [self-documenting](https://www.sitepoint.com/self-documenting-javascript/#dontusesyntaxtricks).
+
+Individual rules can be overridden on a line-by-line basis at the discretion of the programmer by using inline configuration comments. This forces the programmer to explicitly document that they have considered the rule, and decided not to abide by it in that instance.
+
+Other DLx style considerations include:
+* Order things alphabetically whenever sensible, or group items into logical collections and then order alphabetically.
