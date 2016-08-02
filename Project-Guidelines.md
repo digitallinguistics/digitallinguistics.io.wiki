@@ -13,13 +13,20 @@
 * Frameworks (e.g. Backbone, Express) must be approved by the other developers working on that component of the project before being used, because they involve a learning curve.
 
 # Issue Labels
+
+**Type Labels**
 * *bug* - for bugs
 * *documentation* - tasks or questions having to do with documentation
 * *duplicate* - a duplicate question or issue
 * *enhancement* - enhancement to or refactoring of the code base, but which doesn't introduce new features
 * *feature* - new feature requests
-* *general* - general, high-level questions, comments, or tasks for the project
 * *help wanted* - a request for help with a task
+* *meta* - general, high-level questions, comments, or tasks for the project
 * *question* - a question about anything
 * *security* - a bug or other problem that represents a security concern
+
+**Status Labels**
+* *discuss* - needs discussion with relevant stakeholders to determine next steps
+* {milestone} - items that we plan to address in an upcoming milestone
+* *todo* - items that we have decided to implement (but may or may not be scheduled yet)
 * *wontfix* - a feature request that won't be implemented, or a bug that won't be fixed
