@@ -10,5 +10,6 @@ Deviations from and additions to the AirBnB guide are as follows:
 * Order things alphabetically whenever sensible, or group items into logical collections and then order alphabetically.
 * Do not use `ALL_CAPS` for constants. Use regular `camelCase`.
 * Do not use `console` methods when developing for the browser. (They are fine for Node, however.)
+* Write [self-documenting code](https://www.sitepoint.com/self-documenting-javascript/) whenever possible.
 
 Individual rules can be overridden on a line-by-line basis at the discretion of the programmer by using inline configuration comments. This forces the programmer to explicitly document that they have considered the rule, and decided not to abide by it in that instance. If it seems like the stylesheet needs to be changed, [open an issue for discussion](https://github.com/digitallinguistics/dlx-org/issues).
