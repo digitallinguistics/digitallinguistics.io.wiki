@@ -26,7 +26,7 @@
 * *security* (#b60205) - a bug or other problem that represents a security concern
 
 **Status Labels**
-* *discuss* - needs discussion with relevant stakeholders to determine next steps
+* *needs discussion* - needs discussion with relevant stakeholders to determine next steps
 * {milestone} - items that we plan to address in an upcoming milestone
 * *todo* - items that we have decided to implement (but may or may not be scheduled yet)
 * *wontfix* - a feature request that won't be implemented, or a bug that won't be fixed
