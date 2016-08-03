@@ -15,15 +15,15 @@
 # Issue Labels
 
 **Type Labels**
-* *bug* - for bugs
-* *documentation* - tasks or questions having to do with documentation
-* *duplicate* - a duplicate question or issue
-* *enhancement* - enhancement to or refactoring of the code base, but which doesn't introduce new features
-* *feature* - new feature requests
-* *help wanted* - a request for help with a task
-* *meta* - general, high-level questions, comments, or tasks for the project
-* *question* - a question about anything
-* *security* - a bug or other problem that represents a security concern
+* *bug* (#d93f0b) - for bugs
+* *documentation* (#0052cc) - tasks or questions having to do with documentation
+* *duplicate* (#ccc) - a duplicate question or issue
+* *enhancement* (#0e8a16) - enhancement to or refactoring of the code base, but which doesn't introduce new features
+* *feature* (#1d76db) - new feature requests
+* *help wanted* (#fbca04) - a request for help with a task
+* *meta* (#006b75) - general, high-level questions, comments, or tasks for the project
+* *question* (#5319e7) - a question about anything
+* *security* (#b60205) - a bug or other problem that represents a security concern
 
 **Status Labels**
 * *discuss* - needs discussion with relevant stakeholders to determine next steps
