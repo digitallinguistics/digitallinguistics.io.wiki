@@ -29,4 +29,5 @@
 * *needs discussion* (#1d76db) - needs discussion with relevant stakeholders to determine next steps
 * {milestone} - items that we plan to address in an upcoming milestone
 * *todo* (#b60205) - items that we have decided to implement (but may or may not be scheduled yet)
+* *needs testing* (#fef2c0) - items that have been implemented but need testing
 * *wontfix* (#ffffff) - a feature request that won't be implemented, or a bug that won't be fixed
