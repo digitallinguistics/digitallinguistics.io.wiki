@@ -16,17 +16,17 @@
 
 **Type Labels**
 * *bug* (#d93f0b) - for bugs
-* *documentation* (#0052cc) - tasks or questions having to do with documentation
-* *duplicate* (#ccc) - a duplicate question or issue
+* *documentation* (#5319e7) - tasks or questions having to do with documentation
+* *duplicate* (#cccccc) - a duplicate question or issue
 * *enhancement* (#0e8a16) - enhancement to or refactoring of the code base, but which doesn't introduce new features
-* *feature* (#1d76db) - new feature requests
+* *feature* (##0052cc) - new feature requests
 * *help wanted* (#fbca04) - a request for help with a task
 * *meta* (#006b75) - general, high-level questions, comments, or tasks for the project
-* *question* (#5319e7) - a question about anything
-* *security* (#b60205) - a bug or other problem that represents a security concern
+* *question* (#d4c5f9) - a question about anything
+* *security* (#000000) - a bug or other problem that represents a security concern
 
 **Status Labels**
-* *needs discussion* - needs discussion with relevant stakeholders to determine next steps
+* *needs discussion* (#1d76db) - needs discussion with relevant stakeholders to determine next steps
 * {milestone} - items that we plan to address in an upcoming milestone
-* *todo* - items that we have decided to implement (but may or may not be scheduled yet)
-* *wontfix* - a feature request that won't be implemented, or a bug that won't be fixed
+* *todo* (#b60205) - items that we have decided to implement (but may or may not be scheduled yet)
+* *wontfix* (#ffffff) - a feature request that won't be implemented, or a bug that won't be fixed
