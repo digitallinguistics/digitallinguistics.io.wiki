@@ -22,7 +22,7 @@
 * *feature* (##0052cc) - new feature requests
 * *help wanted* (#fbca04) - a request for help with a task
 * *meta* (#006b75) - general, high-level questions, comments, or tasks for the project
-* *question* (#d4c5f9) - a question about anything
+* *question* (#cc317c) - a question about anything
 * *security* (#000000) - a bug or other problem that represents a security concern
 
 **Status Labels**
