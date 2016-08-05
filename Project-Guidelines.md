@@ -15,7 +15,7 @@
 # Issue Labels
 
 **Type Labels**
-* *bug* (#d93f0b) - for bugs
+* *bug* (#fc2929) - for bugs
 * *documentation* (#5319e7) - tasks or questions having to do with documentation
 * *duplicate* (#cccccc) - a duplicate question or issue
 * *enhancement* (#0e8a16) - enhancement to or refactoring of the code base, but which doesn't introduce new features
