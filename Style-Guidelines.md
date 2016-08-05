@@ -12,4 +12,8 @@ Deviations from and additions to the AirBnB guide are as follows:
 * Do not use `console` methods when developing for the browser. (They are fine for Node, however.)
 * Write [self-documenting code](https://www.sitepoint.com/self-documenting-javascript/) whenever possible.
 
-Individual rules can be overridden on a line-by-line basis at the discretion of the programmer by using inline configuration comments. This forces the programmer to explicitly document that they have considered the rule, and decided not to abide by it in that instance. If it seems like the stylesheet needs to be changed, [open an issue for discussion](https://github.com/digitallinguistics/dlx-org/issues).
+How to work with these guidelines:
+* Individual rules can be ignored on a line-by-line basis at the discretion of the programmer by using inline configuration comments (e.g. `// eslint-disable-line init-declarations`). This forces the programmer to explicitly document that they have considered the rule, and decided not to abide by it in that instance.
+* ESLint rules that only raise a warning (as opposed to an error) are merely preferences, and can be ignored (with good justification) without adding an inline comment.
+* ESLint rules that raise an error should not be ignored without adding an inline comment. It is strongly recommended that developers adhere to error-level rules whenever possible.
+* If you think the stylesheet needs to be changed, and is too strict/lax for a certain rule, [open an issue for discussion](https://github.com/digitallinguistics/dlx-org/issues).
