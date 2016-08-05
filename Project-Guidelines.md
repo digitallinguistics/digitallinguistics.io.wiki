@@ -19,7 +19,7 @@
 * *docs* (#5319e7) - tasks or questions having to do with documentation
 * *duplicate* (#cccccc) - a duplicate question or issue
 * *enhancement* (#84b6eb) - enhancement to or refactoring of the code base, but which doesn't introduce new features
-* *feature* (##0052cc) - new feature requests
+* *feature* (#0052cc) - new feature requests
 * *help* (#fbca04) - a request for help with a task
 * *meta* (#006b75) - general, high-level questions, comments, or tasks for the project
 * *question* (#cc317c) - a question about anything
