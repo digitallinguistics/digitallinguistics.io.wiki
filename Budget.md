@@ -6,4 +6,5 @@ Azure     |   `~ $ 115.00` | App Service
 Bluehost  |     `$  12.50` | SSL Wildcard Certificate ($149/yr.)
 Bluehost  |     `$   3.95` | Web Hosting
 Bluehost  |     `$   3.99` | Dedicated IP
-**Total** | **`$ 165.44`** |
+npm       |     `$  14.00` | npm organization (@digitallinguistics)
+**Total** | **`$ 179.44`** |
