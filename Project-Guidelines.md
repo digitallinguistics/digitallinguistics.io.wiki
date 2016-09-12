@@ -26,8 +26,9 @@
 * *security* (#000000) - a bug or other problem that represents a security concern
 
 **Status Labels**
+* *blocked* (#b60205) - waiting on another issue, or a feature to be implemented, etc.
 * *discuss* (#1d76db) - needs discussion with relevant stakeholders to determine next steps
 * {milestone} - items that we plan to address in an upcoming milestone
-* *todo* (#b60205) - items that we have decided to implement (but may or may not be scheduled yet)
+* *todo* (#006b75) - items that we have decided to implement (but may or may not be scheduled yet)
 * *tests* (#0e8a16) - items that have been implemented but need testing
 * *wontfix* (#ffffff) - a feature request that won't be implemented, or a bug that won't be fixed
