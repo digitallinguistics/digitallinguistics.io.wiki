@@ -14,9 +14,10 @@ Repo            | Domain                    | Description
 `dlx‑py`        |   [GitHub][16], [npm][17] | A Python library for working with linguistic data in DLx format.
 `dlx-rb`        |   [GitHub][22], [npm][23] | A Ruby library for working with linguistic data in DLx format.
 `dlx‑spec`      |   [`schemas.dlx.org`][18] | The specification for the DLx data format, using JSON Schema.
+`dlx-styles`    |               [GitHub][1] | Various style guides, branding, and pattern libraries for DLx projects.
 `dlx‑writer`    |    [`writer.dlx.org`][19] | A platform for writing linguistic publications in HTML, using live DLx data.
 
-[1]:  https://github.com/digitallinguistics/assets
+[1]:  https://github.com/digitallinguistics/dlx-styles
 [2]:  https://digitallinguistics.github.io/dlx-api
 [3]:  https://digitallinguistics.github.io/dlx-api-js
 [4]:  https://www.npmjs.com/package/dlx-js
