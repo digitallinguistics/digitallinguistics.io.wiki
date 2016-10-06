@@ -1,6 +1,5 @@
 Repo            | Domain                    | Description
 --------------- | ------------------------: | -----------
-`assets`        |        [`cdn.dlx.org`][1] | Branding assets and other images for use across DLx projects. Mostly SVGs.
 `dlx‑api`       |        [`api.dlx.org`][2] | Source code for the DLx API.
 `dlx‑api‑js`    |     [GitHub][3], [npm][4] | A JavaScript SDK for interacting with the DLx API.
 `dlx‑api‑node`  |     [GitHub][5], [npm][6] | A Node.js SDK for interacting with the DLx API.
